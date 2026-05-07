@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <title>Semakan Keputusan</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f5f7fb;
+        }
+
+        /* NAVBAR */
+        .navbar {
+            background: #1f3c88;
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+            color: white;
+        }
+
+        .navbar ul {
+            list-style: none;
+            display: flex;
+        }
+
+        .navbar ul li {
+            margin-left: 20px;
+        }
+
+        .navbar ul li a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .navbar ul li a:hover {
+            color: #ffd700;
+        }
+
+        /* TITLE */
+        .title {
+            text-align: center;
+            margin: 30px 0;
+        }
+
+        .title h1 {
+            color: #1f3c88;
+        }
+
+        /* FORM */
+        .form-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .form-box {
+            background: linear-gradient(180deg, #4a6cf7, #6a8cff);
+            padding: 30px;
+            border-radius: 15px;
+            width: 400px;
+            color: white;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        .form-box h2 {
+            margin-bottom: 20px;
+        }
+
+        .form-box label {
+            display: block;
+            text-align: left;
+            margin-top: 10px;
+            font-size: 13px;
+        }
+
+        .form-box input {
+            width: 100%;
+            padding: 10px;
+            border-radius: 8px;
+            border: none;
+            margin-top: 5px;
+        }
+
+        .form-box button {
+            width: 100%;
+            margin-top: 15px;
+            padding: 10px;
+            border: none;
+            border-radius: 8px;
+            background: white;
+            color: black;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .form-box button:hover {
+            background: #ffd700;
+        }
+
+        .notice {
+            margin-top: 15px;
+            background: white;
+            color: red;
+            padding: 10px;
+            border-radius: 10px;
+            font-size: 12px;
+        }
+
+    </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+    <div><b>SISTEM KEPUTUSAN PENTAKSIRAN BERTERUSAN</b></div>
+    <ul>
+        <li><a href="khusus.html">Khusus</a></li>
+        <a href="khusus.html"></a>
+        <li><a href="semakan.html">Semakan</a></li>
+        <a href="semakan.html"></a>
+        <li><a href="#">Maklumat</a></li>
+        <li><a href="#">Hubungi</a></li>
+    </ul>
+</div>
+
+<!-- TITLE -->
+<div class="title">
+    <h1>SEMAKAN KEPUTUSAN PENTAKSIRAN</h1>
+</div>
+
+<!-- FORM -->
+<div class="form-container">
+    <div class="form-box">
+        <h2>Sistem Semakan (SKPB)</h2>
+
+        <label>ANGKA GILIRAN</label>
+        <input type="text" placeholder="Contoh: KV12345">
+
+        <label>NAMA MURID</label>
+        <input type="text" placeholder="Nama penuh">
+
+        <button>SEMAK</button>
+
+        <div class="notice">
+            <b>PERHATIAN</b><br>
+            Sila masukkan angka giliran dengan betul
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
